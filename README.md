@@ -28,22 +28,8 @@
 
 建议使用 Python 3.10 及以上版本。本工作区当前检测到的解释器是 Python 3.13，Notebook 内核为 Python 3。
 
-### 1. 进入项目目录
 
-```powershell
-cd "D:\workdata\ReadingBook\Statistics with Julia\python描述"
-```
-
-Windows 用户建议先切换到 UTF-8 终端，避免中文路径、中文文件名或中文输出乱码：
-
-```powershell
-[Console]::InputEncoding = [System.Text.UTF8Encoding]::new($false)
-[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
-$OutputEncoding = [System.Text.UTF8Encoding]::new($false)
-chcp 65001
-```
-
-### 2. 安装常用依赖
+### 1. 安装常用依赖
 
 如果不使用现有 `.pydeps/`，可以在自己的虚拟环境中安装：
 
@@ -64,7 +50,7 @@ python -m pip install numpy pandas scipy matplotlib seaborn statsmodels numba re
 - 性能演示：`numba`
 - Notebook 运行：`jupyter`、`ipykernel`
 
-### 3. 启动 Notebook
+### 2. 启动 Notebook
 
 ```powershell
 jupyter notebook
